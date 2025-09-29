@@ -19,7 +19,7 @@ const Auth: React.FC<AuthProps> = ({ onSignIn }) => {
         <div className="w-full max-w-md p-8 space-y-6 bg-black/50 border-2 border-pink-500/50 rounded-2xl shadow-2xl shadow-pink-500/20">
             <header className="text-center">
                 <h1 className="text-5xl font-title text-white tracking-wider text-glow-pink">
-                    Sports Bingo
+                    sport.bingo
                 </h1>
                 <p className="mt-2 text-slate-300 text-lg">Enter your name to join the action</p>
             </header>
